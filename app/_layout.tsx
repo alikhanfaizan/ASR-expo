@@ -15,7 +15,16 @@ export default function RootLayout() {
   return (
     <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
       <Stack>
+        <Stack.Screen name="index" options={{ headerShown: false }} />
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+        <Stack.Screen name="auth/login" options={{ headerShown: false }} />
+        <Stack.Screen name="home" options={{ headerShown: false }} />
+         <Stack.Screen name="auth/register" options={{ headerShown: false }} />
+         <Stack.Screen name="skin-care/index" options={{ headerShown: false }} />
+         <Stack.Screen name="gp-ortho/index" options={{ headerShown: false }} />
+         <Stack.Screen name="gynecology/index" options={{ headerShown: false }} />
+         <Stack.Screen name="gallery/index" options={{ headerShown: false }} />
+         <Stack.Screen name="pdf/index" options={{ headerShown: false }} />
         <Stack.Screen name="modal" options={{ presentation: 'modal', title: 'Modal' }} />
       </Stack>
       <StatusBar style="auto" />
